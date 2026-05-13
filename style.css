@@ -1,0 +1,40 @@
+/* Tailwind CSS setup is added in the HTML file:
+<script src="https://cdn.tailwindcss.com"></script>
+*/
+
+/* Optional custom CSS enhancements */
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+header h1 {
+  letter-spacing: -1px;
+}
+
+textarea {
+  outline: none;
+}
+
+textarea:focus,
+input:focus {
+  border-color: #000;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+details summary {
+  cursor: pointer;
+}
+
+#answer-text {
+  white-space: pre-wrap;
+  line-height: 1.7;
+}
